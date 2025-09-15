@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BTEB Result Checker",
+    "description": "A dedicated app for students of Magura Polytechnic Institute to check their BTEB results.",
+    "stack": ["React", "Vercel"],
+    "category": "Educational",
+    "url": "https://your-demo-link.com",
+    "updatedAt": "2025-09-15"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "Personal portfolio built with Next.js, Tailwind, and Firebase.",
+    "stack": ["Next.js", "Tailwind", "Firebase"],
+    "category": "Personal",
+    "url": "https://myportfolio.com",
+    "updatedAt": "2025-09-10"
+  },
+  {
+    "title": "E-Commerce Store",
+    "description": "A modern full-stack e-commerce web app with shopping cart and Stripe payments.",
+    "stack": ["MERN", "Stripe", "Vercel"],
+    "category": "Business",
+    "url": "https://myecommercesite.com",
+    "updatedAt": "2025-09-05"
+  }
+]
