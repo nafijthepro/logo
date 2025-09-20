@@ -1,10 +1,10 @@
 [
   {
-    "title": "BTEB Result Checker",
-    "description": "A dedicated app for students of Magura Polytechnic Institute to check their BTEB results.",
-    "stack": ["React", "Vercel"],
+    "title": "AI BASED RECIPE MAKER",
+    "description": "A dedicated app for FOOD LOVER",
+    "stack": ["next js", "auth"],
     "category": "Educational",
-    "url": "https://your-demo-link.com",
+    "url": "https://smart-recipe-nafij.vercel.app/",
     "updatedAt": "2025-09-15"
   },
   {
@@ -12,15 +12,15 @@
     "description": "Personal portfolio built with Next.js, Tailwind, and Firebase.",
     "stack": ["Next.js", "Tailwind", "Firebase"],
     "category": "Personal",
-    "url": "https://myportfolio.com",
+    "url": "hnafijrahaman.vercel.app",
     "updatedAt": "2025-09-10"
   },
   {
-    "title": "E-Commerce Store",
-    "description": "A modern full-stack e-commerce web app with shopping cart and Stripe payments.",
-    "stack": ["MERN", "Stripe", "Vercel"],
+    "title": "A ai intrigated landing page",
+    "description": "A modern full-stack web landing page with ai intrigations.",
+    "stack": ["MERN", "GEMINI API", "Vercel"],
     "category": "Business",
-    "url": "https://myecommercesite.com",
+    "url": "https://nafij-landing.vercel.app/",
     "updatedAt": "2025-09-05"
   }
 ]
