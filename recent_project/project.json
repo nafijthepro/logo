@@ -8,12 +8,12 @@
     "updatedAt": "2025-09-15"
   },
   {
-    "title": "Portfolio Website",
-    "description": "Personal portfolio built with Next.js, Tailwind, and Firebase.",
+    "title": "E-commerce website",
+    "description": "E-commerce website built with Next.js, Tailwind,Mongodb and Firebase.",
     "stack": ["Next.js", "Tailwind", "Firebase"],
-    "category": "Personal",
-    "url": "hnafijrahaman.vercel.app",
-    "updatedAt": "2025-09-10"
+    "category": "Buisness",
+    "url": "https://ecommerce-nafij.vercel.app/",
+    "updatedAt": "2025-10-01"
   },
   {
     "title": "A ai intrigated landing page",
